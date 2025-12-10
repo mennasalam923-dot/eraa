@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parfum – About</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <div class="search-container">
+  <input type="text" id="search" placeholder="Search for your favorite perfume...">
+  <button onclick="searchPerfume()">Search</button>
+</div>
+
+  <header class="navbar">
+    <div class="logo">PARFUM</div>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <span class="cart-badge">Cart: <span id="cart-count">0</span></span>
+    </nav>
+  </header>
+
+  <section class="section-padding" id="about">
+    <h1>Our story</h1>
+    <p class="max-600">
+      Parfum was born from a love of scent and memory. Each bottle is crafted in small batches
+      with carefully sourced ingredients and a focus on sustainability.
+    </p>
+  </section>
+
+  <section class="artisanal-section">
+  <div class="container">
+    <div class="section-header">
+      <h1>The artisanal difference</h1>
+    </div>
+    
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">95%</div>
+        <h3>SUSTAINABILITY FIRST</h3>
+        <p>Over 95% of our ingredients are responsibly sourced, supporting local communities and preserving biodiversity. Our commitment to sustainability is more than a principle.</p>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-number">100%</div>
+        <h3>CRUELTY-FREE EXCELLENCE</h3>
+        <p>We are proudly cruelty-free, ensuring that none of our products are tested on animals. This principle is woven into our brand's DNA, and our dedication to ethical standards.</p>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-number">100%</div>
+        <h3>ARTISTIC EXPRESSION</h3>
+        <p>Each of our fragrances is a result of creative vision. This commitment to artistic expression leads to scents that are 100% unique, testaments to our creativity and excellence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section class="section-padding principles">
+    <h2>Our guiding principles</h2>
+    <div class="principles-grid">
+      <div class="principle">
+        <h3>Craft</h3>
+        <p>Hand-blended in our studio with attention to every note.</p>
+      </div>
+      <div class="principle">
+        <h3>Quality</h3>
+        <p>High-concentration fragrances designed to last all day.</p>
+      </div>
+      <div class="principle">
+        <h3>Care</h3>
+        <p>Thoughtful packaging and ingredients that respect the earth.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding" id="contact">
+    <h2>Contact us</h2>
+    <form class="contact-form">
+      <input type="text" id="contact-name" placeholder="Your name">
+      <input type="email" id="contact-email" placeholder="Your email">
+      <textarea id="contact-message" rows="4" placeholder="Your message"></textarea>
+      <button type="button" class="btn-primary" id="contact-submit">Send message</button>
+    </form>
+  </section>
+
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <img src="imgs/PARFUM.png" alt="PARFUM" class="newsletter-logo">
+      <h2>We send great emails.</h2>
+      <p>Be the first to know about new scents, stories, and offers.</p>
+      <div class="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email">
+        <button class="btn-light" id="subscribe-btn">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 PARFUM. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

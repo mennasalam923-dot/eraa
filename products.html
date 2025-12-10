@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parfum – All Fragrances</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <div class="search-container">
+  <input type="text" id="search" placeholder="Search for your favorite perfume...">
+  <button onclick="searchPerfume()">Search</button>
+</div>
+
+  <header class="navbar">
+    <div class="logo">PARFUM</div>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link active">Products</a>
+      <a href="about.html" class="nav-link">About</a>
+      <span class="cart-badge">Cart: <span id="cart-count">0</span></span>
+    </nav>
+  </header>
+
+  <section class="page-hero section-padding">
+    <h1>All fragrances</h1>
+    <p>Explore our full collection of timeless perfumes.</p>
+  </section>
+
+  <section class="filters section-padding">
+    <h2>Filter by mood</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="floral">Floral</button>
+      <button class="filter-btn" data-filter="woody">Woody</button>
+      <button class="filter-btn" data-filter="citrus">Citrus</button>
+    </div>
+    
+  </section>
+
+  <section class="products section-padding">
+    <div class="products-grid">
+      <article class="product-card" data-type="floral">
+        <img src="imgs/meadow.svg" alt="Meadow perfume">
+        <h3>Meadow</h3>
+        <p class="product-notes">Floral · Soft · Fresh</p>
+        <p class="product-price">$78.00</p>
+        <button class="btn-secondary add-to-cart" data-name="Meadow">Add to cart</button>
+      </article>
+
+      <article class="product-card" data-type="woody">
+        <img src="imgs/jardinea.svg" alt="Jardinea perfume">
+        <h3>Jardinea</h3>
+        <p class="product-notes">Woody · Spice · Deep</p>
+        <p class="product-price">$86.00</p>
+        <button class="btn-secondary add-to-cart" data-name="Jardinea">Add to cart</button>
+      </article>
+
+      <article class="product-card" data-type="fruity">
+        <img src="imgs/Spritz.svg" alt="Spritz perfume">
+        <h3>Spritz</h3>
+        <p class="product-notes">Fruity · Light</p>
+        <p class="product-price">$90.00</p>
+        <button class="btn-secondary add-to-cart" data-name="Spritz">Add to cart</button>
+      </article>
+
+      <article class="product-card" data-type="fruity">
+        <img src="imgs/Powder.svg" alt="Powder perfume">
+        <h3>Powder</h3>
+        <p class="product-notes">ULTRA CLEAN</p>
+        <p class="product-price">$55.00</p>
+        <button class="btn-secondary add-to-cart" data-name="Powder">Add to cart</button>
+      </article>
+
+<article class="product-card" data-type="citrus">
+        <img src="imgs/citrus.svg" alt="Citrus perfume">
+        <h3>Citrus</h3>
+        <p class="product-notes">TANGY</p>
+        <p class="product-price">$45.00</p>
+        <button class="btn-secondary add-to-cart" data-name="citrus">Add to cart</button>
+      </article>
+
+      <article class="product-card" data-type="calming">
+        <img src="imgs/lavanda.svg" alt="Lavanda perfume">
+        <h3>Lavanda</h3>
+        <p class="product-notes">Citrus · Bright · Clean</p>
+        <p class="product-price">$74.00</p>
+        <button class="btn-secondary add-to-cart" data-name="Lavanda">Add to cart</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <img src="imgs/PARFUM.png" alt="PARFUM" class="newsletter-logo">
+      <h2>We send great emails.</h2>
+      <p>Be the first to know about new scents, stories, and offers.</p>
+      <div class="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email">
+        <button class="btn-light" id="subscribe-btn">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 PARFUM. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
